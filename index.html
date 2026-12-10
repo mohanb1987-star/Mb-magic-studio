@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MB MAGIC STUDIO</title>
+<style>
+:root{--bg:#090613;--panel:#171027;--line:#35244f;--purple:#8d42ff;--pink:#df4cff;--gold:#ffd66b;--muted:#bdb4ce}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#41146b 0,transparent 38%),var(--bg);color:#fff;font-family:Arial,sans-serif}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 max(20px,5vw);border-bottom:1px solid var(--line);background:#0b0714ed;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.brand{font-weight:900;letter-spacing:1px;font-size:20px}.brand b{color:var(--gold)}.tag{font-size:11px;color:var(--muted);margin-top:4px}
+nav{display:flex;gap:22px}nav a{color:#ded4ef;text-decoration:none;font-size:13px}
+button,.button{border:0;border-radius:12px;padding:12px 17px;background:linear-gradient(100deg,var(--purple),var(--pink));color:white;font-weight:bold;cursor:pointer}
+button.secondary{background:#211733;border:1px solid #68499a}button:disabled{opacity:.45;cursor:not-allowed}
+main{max-width:1100px;margin:auto;padding:28px 20px}.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;padding:26px 0 38px}
+h1{font-size:clamp(36px,5vw,58px);line-height:1.04;margin:12px 0}.gold{color:var(--gold)}p{color:var(--muted);line-height:1.6}
+.hero p{max-width:580px}.art{border:1px solid #633b91;border-radius:24px;padding:18px;background:linear-gradient(145deg,#30164d,#100b20);box-shadow:0 0 45px #8d42ff25}
+.artbox{height:220px;border-radius:17px;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 50% 22%,#ffcc79,transparent 25%),linear-gradient(145deg,#613091,#15132e 72%);font-size:28px;font-weight:900}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.pill{border:1px solid #634487;border-radius:30px;padding:7px 11px;font-size:11px;color:#e7d9fb}
+.sectionhead{display:flex;justify-content:space-between;align-items:end;margin:22px 0 14px}.sectionhead h2{margin:0;font-size:24px}.hint{font-size:12px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:18px}.card h3{margin:0 0 7px;font-size:16px}.card p{font-size:12px;margin:0}
+.panel{margin-top:24px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{margin:13px 0}.field label{display:block;font-size:12px;color:#e7ddf5;margin-bottom:7px}
+textarea,input,select{width:100%;border:1px solid #4a3563;background:#0d0918;color:white;border-radius:10px;padding:12px;font:inherit}textarea{min-height:116px;resize:vertical}
+.upload{border:1px dashed #8054b0;padding:14px;border-radius:12px;color:var(--muted);font-size:12px}.upload img{max-width:100%;max-height:180px;display:block;margin:12px auto 0;border-radius:10px}
+.notice{background:#211733;border-radius:11px;padding:12px;font-size:11px;color:#d5c4eb;line-height:1.5;margin-top:14px}
+.result{display:none;margin-top:14px;padding:14px;border:1px solid #7651a5;border-radius:12px;background:#120d20}.result h3{margin:0 0 7px}.result pre{white-space:pre-wrap;word-break:break-word;color:#e6d9f6;font:12px/1.5 Arial}
+.project{padding:12px 0;border-bottom:1px solid var(--line)}.project:last-child{border:0}
+footer{text-align:center;color:#887e99;border-top:1px solid var(--line);padding:25px;font-size:11px;margin-top:30px}
+@media(max-width:760px){nav{display:none}.hero{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.formgrid{grid-template-columns:1fr}}
+@media(max-width:440px){.cards{grid-template-columns:1fr}header{padding:0 14px}main{padding:20px 14px}}
+</style></head>
+<body>
+<header><div><div class="brand"><b>MB</b> MAGIC STUDIO</div><div class="tag">IMAGINE IT. CREATE IT.</div></div>
+<nav><a href="#features">Features</a><a href="#create">Create</a><a href="#projects">My Projects</a></nav>
+<button onclick="document.querySelector('#create').scrollIntoView({behavior:'smooth'})">Create Video</button></header>
+<main>
+<section class="hero"><div><span class="pill">AI VIDEO CREATION WORKSPACE</span><h1>Your idea.<br><span class="gold">Your movie.</span></h1>
+<p>Turn a story idea into a video project. Write in Tamil or English, plan scenes, and prepare prompts for AI video generation.</p>
+<button onclick="document.querySelector('#create').scrollIntoView({behavior:'smooth'})">Start creating →</button>
+<div class="pills"><span class="pill">Tamil + English</span><span class="pill">1080p target</span><span class="pill">5 daily demo credits</span></div></div>
+<div class="art"><div class="artbox">🎬<br>MB MAGIC STUDIO<br><small style="font-size:12px;color:#f2dfff">Imagine It. Create It.</small></div><div class="pills"><span class="pill">Text to Video</span><span class="pill">Image to Video</span><span class="pill">Scene Planner</span></div></div></section>
+
+<section id="features"><div class="sectionhead"><h2>Creative tools</h2><span class="hint">Version 1 preview</span></div><div class="cards">
+<div class="card"><h3>✍️ Text to Video</h3><p>Describe your video idea and prepare a generation prompt.</p></div>
+<div class="card"><h3>🖼️ Image to Video</h3><p>Choose a reference image and include it in your project brief.</p></div>
+<div class="card"><h3>🎙️ Tamil Voice</h3><p>Plan Tamil or English narration for your scenes.</p></div>
+<div class="card"><h3>🎭 Character Lock</h3><p>Save character descriptions to reuse across scenes.</p></div>
+<div class="card"><h3>🎞️ Scene Planner</h3><p>Break a story into scenes with camera and audio notes.</p></div>
+<div class="card"><h3>🎵 Music & Editing</h3><p>Plan background music, transitions and final output.</p></div>
+</div></section>
+
+<section id="create" class="panel"><div class="sectionhead"><h2>Create a video project</h2><span class="hint" id="credits">5 / 5 demo credits today</span></div>
+<form id="form"><div class="field"><label for="idea">Your video idea / கதை</label><textarea id="idea" placeholder="உதாரணம்: ஒரு வீரமான சிறுவன் மர்மமான காட்டுக்குள் செல்கிறான்..."></textarea></div>
+<div class="formgrid"><div class="field"><label for="type">Creation type</label><select id="type"><option>Text to Video</option><option>Image to Video</option><option>Scene-by-scene story</option></select></div>
+<div class="field"><label for="lang">Language</label><select id="lang"><option>Tamil</option><option>English</option><option>Tamil + English</option></select></div>
+<div class="field"><label for="quality">Target quality</label><select id="quality"><option>1080p Full HD</option><option>720p HD</option></select></div>
+<div class="field"><label for="length">Duration</label><select id="length"><option>30 seconds</option><option>1 minute</option><option>2 minutes</option></select></div></div>
+<div class="field"><label for="image">Reference image (optional)</label><div class="upload">Select a photo to attach to this project.<input id="image" type="file" accept="image/*"><img id="preview" alt="" style="display:none"></div></div>
+<button id="submit" type="submit">Prepare project</button></form>
+<div class="result" id="result"><h3>Project brief prepared</h3><pre id="brief"></pre><button class="secondary" id="copy">Copy brief</button></div>
+<div class="notice"><b>Important:</b> This is a working front-end prototype. It prepares and saves project briefs in this browser, but does not generate actual video yet. Real video generation requires a connected AI provider API, secure backend, and may involve provider charges. The 5 daily credits shown here are demo credits only, not live video credits.</div>
+</section>
+
+<section id="projects" class="panel"><div class="sectionhead"><h2>My Projects</h2><span class="hint">Saved on this device</span></div><div id="projectList"><p>No projects yet. Create your first project above.</p></div></section>
+</main><footer>© 2026 MB MAGIC STUDIO · Prototype v1</footer>
+<script>
+const $=id=>document.getElementById(id);let currentBrief='';
+function loadProjects(){let a=JSON.parse(localStorage.getItem('mbms_projects')||'[]');$('projectList').innerHTML=a.length?a.map(x=>`<div class="project"><b>${escapeHtml(x.title)}</b><div class="hint">${escapeHtml(x.meta)}</div><p>${escapeHtml(x.idea.slice(0,180))}</p></div>`).join(''):'<p>No projects yet. Create your first project above.</p>'}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('image').addEventListener('change',e=>{let f=e.target.files[0];if(!f)return;let u=URL.createObjectURL(f);$('preview').src=u;$('preview').style.display='block'});
+$('form').addEventListener('submit',e=>{e.preventDefault();let idea=$('idea').value.trim();if(!idea){alert('Please enter your video idea / உங்கள் கதையை எழுதுங்கள்.');return}
+let file=$('image').files[0];currentBrief=`MB MAGIC STUDIO — VIDEO PROJECT BRIEF\\n\\nIdea: ${idea}\\nCreation: ${$('type').value}\\nLanguage: ${$('lang').value}\\nTarget quality: ${$('quality').value}\\nDuration: ${$('length').value}\\nReference image: ${file?file.name:'None'}\\n\\nGenerate a cinematic video. Keep characters visually consistent across scenes. Use clear camera movement, natural motion, suitable lighting, and matching audio.`;
+$('brief').textContent=currentBrief;$('result').style.display='block';
+let a=JSON.parse(localStorage.getItem('mbms_projects')||'[]');a.unshift({title:idea.slice(0,48),idea,meta:`${$('type').value} · ${$('lang').value} · ${$('quality').value} · ${$('length').value}`});localStorage.setItem('mbms_projects',JSON.stringify(a.slice(0,20)));loadProjects();});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(currentBrief);$('copy').textContent='Copied!'}catch(e){$('copy').textContent='Select and copy the text above'}});
+loadProjects();
+</script></body></html>
